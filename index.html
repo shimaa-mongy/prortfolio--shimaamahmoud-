@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shimaa Mahmoud | AI &amp; Machine Learning Engineer</title>
+  <meta name="description" content="Portfolio of Shimaa Mahmoud, AI &amp; Machine Learning Engineer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Sora:wght@400;600;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="glow-cursor" aria-hidden="true"></div>
+  <div class="dot-cursor" aria-hidden="true"></div>
+  <div class="shapes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">&lt;SM/&gt;</a>
+    <button class="burger" id="burger" aria-label="Menu"
+      aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav id="menu" aria-label="Main">
+      <a href="#home" data-i18n="nav.home">Home</a><a href="#about" data-i18n="nav.about">About</a>
+      <a href="#education" data-i18n="nav.education">Education</a><a href="#experience"
+        data-i18n="nav.experience">Experience</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a><a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#testimonials" data-i18n="nav.testimonials">Testimonials</a><a href="#services"
+        data-i18n="nav.services">Services</a>
+      <a href="#contact" data-i18n="nav.contact">Get In Touch</a>
+    </nav>
+    <div class="nav-right">
+      <button class="btn ghost sm" id="langBtn" aria-label="Switch language">العربية</button>
+      <a class="btn sm" href="assets/cv/Shimaa-Mahmoud-CV.pdf" download>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16" />
+        </svg>
+        <span data-i18n="btn.cv">Download CV</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-img reveal left">
+        <div class="ring">
+          <div class="frame">
+            <img src="assets/images/profile.jpeg" alt="Portrait of Shimaa Mahmoud, AI and Machine Learning Engineer"
+              data-i18n-alt="hero.alt"
+              onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 400 480%27%3E%3Crect width=%27400%27 height=%27480%27 fill=%27%23242860%27/%3E%3Ctext x=%27200%27 y=%27260%27 font-size=%2796%27 fill=%27%23EECAC1%27 text-anchor=%27middle%27 font-family=%27sans-serif%27%3ESM%3C/text%3E%3C/svg%3E'">
+          </div>
+        </div>
+      </div>
+      <div class="hero-txt reveal right">
+        <p class="hello" data-i18n="hero.hello">Hello, I'm</p>
+        <h1>Shimaa Mahmoud</h1>
+        <h2 data-i18n="hero.title">AI &amp; Machine Learning Engineer</h2>
+        <p class="lead" data-i18n="hero.intro">Passionate about Artificial Intelligence, Machine Learning, and Data
+          Science. I enjoy building intelligent solutions, developing predictive models, and transforming data into
+          meaningful insights.</p>
+        <div class="row">
+          <a class="btn magnetic" href="assets/cv/Shimaa-Mahmoud-CV.pdf" download data-i18n="btn.cv">Download CV</a>
+          <a class="btn ghost magnetic" href="#projects" data-i18n="btn.projects">View Projects</a>
+        </div>
+        <div class="stats">
+          <div class="card tilt"><b>AI</b><span data-i18n="stat.1">Artificial Intelligence</span></div>
+          <div class="card tilt"><b>ML</b><span data-i18n="stat.2">Machine Learning</span></div>
+          <div class="card tilt"><b>DS</b><span data-i18n="stat.3">Data Science</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="title reveal" data-i18n="about.title">About Me</h2>
+      <div class="two">
+        <div class="reveal left" id="aboutText">
+          <p data-i18n-html="about.p1"></p>
+          <p data-i18n-html="about.p2"></p>
+          <p data-i18n-html="about.p3"></p>
+        </div>
+        <div class="reveal right chips">
+          <div class="card tilt">Python</div>
+          <div class="card tilt">Machine Learning</div>
+          <div class="card tilt">Deep Learning</div>
+          <div class="card tilt">Data Analysis</div>
+          <div class="card tilt">Model Development</div>
+          <div class="card tilt">Data Science</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2 class="title reveal" data-i18n="edu.title">Education</h2>
+      <div class="card tilt edu reveal">
+        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#EECAC1" stroke-width="1.5">
+          <path d="M2 9l10-5 10 5-10 5z" />
+          <path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.500 6-3v-4.500" />
+          <path d="M22 9v6" />
+        </svg>
+        <div>
+          <h3 data-i18n="edu.degree">Bachelor of Computers and Information</h3>
+          <p data-i18n="edu.uni">Zagazig University</p>
+          <p class="muted" data-i18n="edu.dept">Department of Artificial Intelligence</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2 class="title reveal" data-i18n="exp.title">Experience</h2>
+      <div class="timeline reveal">
+        <div class="card tilt"><span class="tag" data-i18n="exp.tag">Training</span>
+          <h3>NTI – <span data-i18n="exp.org">National Telecommunication Institute</span></h3>
+          <h4 data-i18n="exp.role">AI &amp; Machine Learning Engineer</h4>
+          <ul>
+            <li data-i18n="exp.1">Developed and implemented Machine Learning models to solve real-world problems.</li>
+            <li data-i18n="exp.2">Worked on data preprocessing, cleaning, and exploratory data analysis (EDA).</li>
+            <li data-i18n="exp.3">Built predictive models using Python and Scikit-learn.</li>
+            <li data-i18n="exp.4">Applied Machine Learning algorithms such as Linear Regression, Logistic Regression,
+              Decision Trees, Random Forest, and KNN.</li>
+            <li data-i18n="exp.5">Evaluated and optimized models to improve performance and accuracy.</li>
+            <li data-i18n="exp.6">Worked with data visualization to extract meaningful insights and support data-driven
+              decisions.</li>
+            <li data-i18n="exp.7">Continuously explored new AI and Machine Learning technologies.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="title reveal" data-i18n="skills.title">Technical Skills</h2>
+      <div class="grid" id="skillGrid"></div>
+    </section>
+
+    <section id="projects">
+      <h2 class="title reveal" data-i18n="proj.title">My Projects</h2>
+      <div class="filters" id="filters">
+        <button class="chip active" data-f="all" data-i18n="f.all">All Projects</button>
+        <button class="chip" data-f="ml" data-i18n="f.ml">Machine Learning</button>
+        <button class="chip" data-f="dl" data-i18n="f.dl">Deep Learning</button>
+        <button class="chip" data-f="da" data-i18n="f.da">Data Analysis</button>
+      </div>
+      <div class="grid" id="projectGrid">
+        <!-- Reusable project card: copy this <article>, change data-cat (ml | dl | da), title, text, tech, links. -->
+        <article class="card tilt project" data-cat="ml">
+          <div class="thumb"><span><img src="assets/images/1.jpeg" alt=""></span></div>
+          <h3>Ensemble Learning</h3>
+          <p data-i18n="proj.ens.desc">Machine Learning project exploring ensemble methods that combine multiple models.
+            Edit this description.</p>
+          <div class="techs"><span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span></div>
+          <div class="row"><a class="btn sm" target="_blank" rel="noopener noreferrer"
+              href="https://github.com/shimaa-mongy/Ensemble-Learning">GitHub</a>
+            <!-- Add <a class="btn ghost sm" href="LIVE_URL">Live Demo</a> only when a real demo exists -->
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="testimonials">
+      <h2 class="title reveal" data-i18n="test.title">Testimonials</h2>
+      <div class="two">
+        <form id="fbForm" class="card form reveal left" novalidate>
+          <label><span data-i18n="f.name">Full Name</span><input name="name" maxlength="80" autocomplete="name"></label>
+          <label><span data-i18n="f.email">Email Address</span><input name="email" type="email" maxlength="120"
+              autocomplete="email"></label>
+          <label><span data-i18n="f.msg">Feedback / Message</span><textarea name="message" rows="5"
+              maxlength="600"></textarea></label>
+          <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn" type="submit" data-i18n="btn.feedback">Submit Feedback</button>
+          <p class="status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="reveal right">
+          <div id="fbList" class="fb-list"></div>
+          <p class="muted" id="fbMode"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2 class="title reveal" data-i18n="serv.title">My Services</h2>
+      <div class="grid two-col">
+        <div class="card tilt service reveal">
+          <h3 data-i18n="serv.1.t">Machine Learning Model Development</h3>
+          <p data-i18n="serv.1.d">Developing intelligent Machine Learning models to analyze data, identify patterns, and
+            make accurate predictions that support business decisions.</p>
+          <ul>
+            <li data-i18n="serv.1.a">Predictive Modeling</li>
+            <li data-i18n="serv.1.b">Classification</li>
+            <li data-i18n="serv.1.c">Regression</li>
+            <li data-i18n="serv.1.d2">Model Evaluation</li>
+            <li data-i18n="serv.1.e">Model Optimization</li>
+          </ul>
+        </div>
+        <div class="card tilt service reveal">
+          <h3 data-i18n="serv.2.t">Data Analysis</h3>
+          <p data-i18n="serv.2.d">Transforming raw data into meaningful insights through data cleaning, exploratory
+            analysis, statistical analysis, and data visualization.</p>
+          <ul>
+            <li data-i18n="serv.2.a">Data Cleaning</li>
+            <li data-i18n="serv.2.b">Exploratory Data Analysis</li>
+            <li data-i18n="serv.2.c">Statistical Analysis</li>
+            <li data-i18n="serv.2.d2">Data Visualization</li>
+            <li data-i18n="serv.2.e">Data-Driven Insights</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="title reveal" data-i18n="contact.title">Get In Touch</h2>
+      <div class="two">
+        <div class="reveal left contact-links">
+          <a class="card tilt" href="https://wa.me/201227021592" target="_blank"
+            rel="noopener noreferrer"><b>WhatsApp</b><span dir="ltr">01227021592</span></a>
+          <a class="card tilt"
+            href="mailto:shimaamongy17@gmail.com"><b>Gmail</b><span>shimaamongy17@gmail.com</span></a>
+          <a class="card tilt" href="https://github.com/shimaa-mongy" target="_blank"
+            rel="noopener noreferrer"><b>GitHub</b><span>github.com/shimaa-mongy</span></a>
+          <a class="card tilt" href="#" id="liLink" aria-disabled="true"><b>LinkedIn</b><span
+              data-i18n="contact.soon">Add your LinkedIn URL</span></a>
+        </div>
+        <form id="contactForm" class="card form reveal right" novalidate>
+          <label><span data-i18n="c.name">Name</span><input name="name" maxlength="80"></label>
+          <label><span data-i18n="c.email">Email</span><input name="email" type="email" maxlength="120"></label>
+          <label><span data-i18n="c.subject">Subject</span><input name="subject" maxlength="120"></label>
+          <label><span data-i18n="c.msg">Message</span><textarea name="message" rows="5"
+              maxlength="1000"></textarea></label>
+          <button class="btn" type="submit" data-i18n="btn.send">Send Message</button>
+          <p class="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>© <span id="yr"></span> Shimaa Mahmoud</p>
+  </footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/testimonials.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
